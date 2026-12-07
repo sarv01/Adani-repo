@@ -1,0 +1,169 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Roboto", sans-serif; color: #171717; }
+    #ph { position: absolute; left: 1060px; top: 70px; width: 540px; height: 940px; }
+    #ph-in { position: absolute; inset: 0; }
+    #ph-frame { position: absolute; inset: 0; background: #171717; border-radius: 68px; box-shadow: 0 40px 90px rgba(23,23,23,0.22), 0 0 0 2px #404040; }
+    #ph-screen { position: absolute; left: 14px; top: 14px; width: 512px; height: 912px; border-radius: 54px; background: #ffffff; overflow: hidden; }
+    #ph-head { position: absolute; left: 0; top: 0; width: 512px; height: 76px; border-bottom: 1px solid #e5e5e5; background: #fff; }
+    #ph-head span { position: absolute; left: 28px; top: 26px; font-size: 28px; font-weight: 700; line-height: 1; color: #171717; }
+
+    .photo { position: absolute; left: 24px; top: 92px; width: 464px; height: 262px; border-radius: 12px; overflow: hidden;
+      background: repeating-linear-gradient(90deg, #2b2b2b 0 38px, #303030 38px 40px); }
+    .obj { position: absolute; }
+    .cb { background: linear-gradient(135deg, #b98657, #9a6b40); border-radius: 4px; box-shadow: 0 6px 10px rgba(0,0,0,0.35); }
+    .cb::after { content: ""; position: absolute; left: 0; right: 0; top: 46%; height: 12%; background: rgba(230,214,180,0.75); }
+    .pet { background: linear-gradient(90deg, rgba(150,200,240,0.85), rgba(100,160,215,0.8)); border-radius: 12px 12px 6px 6px; box-shadow: 0 6px 10px rgba(0,0,0,0.35); }
+    .pet::before { content: ""; position: absolute; left: 9px; top: -12px; width: 16px; height: 14px; background: #f5f5f5; border-radius: 3px; }
+    .pet::after { content: ""; position: absolute; left: 0; right: 0; top: 38%; height: 24%; background: rgba(255,255,255,0.8); }
+    .tom { background: radial-gradient(circle at 35% 30%, #e0584b, #b02f25); border-radius: 50%; box-shadow: 0 6px 10px rgba(0,0,0,0.35); }
+    .pot { background: radial-gradient(ellipse at 35% 30%, #a98760, #7a5b3c); border-radius: 48% 52% 46% 54%; box-shadow: 0 6px 10px rgba(0,0,0,0.35); }
+    .leaf { background: linear-gradient(135deg, #5b9b4c, #3e7a35); border-radius: 100% 0 100% 0; box-shadow: 0 5px 8px rgba(0,0,0,0.3); }
+    .det { position: absolute; border: 3px solid #15803d; background: rgba(21,128,61,0.10); border-radius: 4px; }
+    .det.amber { border: 3px dashed #b45309; background: rgba(180,83,9,0.10); }
+    .det.red { border: 3px dashed #b91c1c; background: rgba(185,28,28,0.10); }
+
+    .panel { position: absolute; left: 24px; top: 370px; width: 464px; border-radius: 14px; border: 1.5px solid; padding: 18px 20px; }
+    #ph-status { height: 84px; border-color: #d4d4d4; background: #fafafa; display: flex; align-items: center; gap: 14px; padding: 0 18px; }
+    #ph-spin { flex: none; width: 28px; height: 28px; border-radius: 50%; border: 4px solid #d4d4d4; border-top-color: #525252; }
+    #ph-status p { font-size: 20px; line-height: 28px; color: #262626; }
+    #ph-card { height: 300px; border-color: #15803d; background: #f0fdf4; }
+    #ph-kick { font-size: 20px; font-weight: 700; color: #15803d; text-transform: uppercase; letter-spacing: 0.02em; line-height: 22px; }
+    #ph-title { margin-top: 6px; font-size: 32px; font-weight: 700; color: #171717; line-height: 40px; display: flex; gap: 0.25em; }
+    #ph-title span { display: inline-block; }
+    #ph-code { margin-top: 4px; font-family: "JetBrains Mono", monospace; font-size: 21px; color: #404040; line-height: 26px; }
+    #ph-meta { margin-top: 6px; font-size: 21px; color: #262626; line-height: 26px; }
+    .btn { position: absolute; left: 20px; width: 420px; height: 52px; border-radius: 12px; font-size: 21px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    #ph-ok { top: 164px; background: #15803d; color: #fff; }
+    #ph-ok span { position: absolute; }
+    #ph-other { top: 226px; border: 1.5px solid #737373; color: #262626; font-weight: 600; }
+    #ph-red { height: 178px; border-color: #b91c1c; background: #fef2f2; }
+    #ph-red h3 { font-size: 26px; font-weight: 700; line-height: 34px; color: #171717; }
+    #ph-red p { margin-top: 12px; font-size: 20px; line-height: 28px; color: #262626; }
+
+    #ph-list { position: absolute; left: 24px; top: 466px; width: 464px; }
+    #ph-list h4 { font-size: 20px; font-weight: 700; color: #525252; text-transform: uppercase; letter-spacing: 0.04em; line-height: 22px; margin-bottom: 8px; }
+    .row { height: 52px; margin-bottom: 8px; border: 1.5px solid #e5e5e5; border-radius: 10px; background: #fff; display: flex; align-items: center; padding-left: 16px; gap: 14px; font-size: 22px; color: #262626; }
+    .row i { flex: none; width: 22px; height: 22px; border-radius: 50%; border: 2px solid #a3a3a3; }
+    #row-sel { position: relative; }
+
+    #ph-cursor { position: absolute; left: 0; top: 0; width: 44px; height: 44px; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="phone" data-width="1920" data-height="1080">
+    <div id="ph" class="clip" data-start="0" data-duration="14.17" data-track-index="0">
+      <div id="ph-in">
+        <div id="ph-frame"></div>
+        <div id="ph-screen">
+          <div id="ph-head"><span>Select Category</span></div>
+
+          <div id="ph-photo1" class="photo">
+            <div class="obj cb" style="left:36px;top:82px;width:172px;height:108px;transform:rotate(-6deg)"></div>
+            <div class="obj cb" style="left:236px;top:30px;width:92px;height:72px;transform:rotate(10deg)"></div>
+            <div class="obj pet" style="left:344px;top:46px;width:34px;height:92px;transform:rotate(8deg)"></div>
+            <div id="det1" class="det" style="left:24px;top:68px;width:196px;height:134px"></div>
+            <div id="det2" class="det" style="left:224px;top:18px;width:112px;height:94px"></div>
+            <div id="det3" class="det amber" style="left:328px;top:24px;width:62px;height:120px"></div>
+          </div>
+          <div id="ph-photo2" class="photo" style="opacity:0;visibility:hidden">
+            <div class="obj tom" style="left:54px;top:96px;width:86px;height:86px"></div>
+            <div class="obj leaf" style="left:176px;top:70px;width:96px;height:62px;transform:rotate(-12deg)"></div>
+            <div class="obj pot" style="left:300px;top:120px;width:130px;height:84px;transform:rotate(8deg)"></div>
+            <div id="det4" class="det red" style="left:40px;top:82px;width:114px;height:114px"></div>
+            <div id="det5" class="det red" style="left:166px;top:56px;width:116px;height:92px"></div>
+            <div id="det6" class="det red" style="left:288px;top:106px;width:154px;height:112px"></div>
+          </div>
+
+          <div id="ph-status" class="panel" style="opacity:0;visibility:hidden">
+            <div id="ph-spin"></div>
+            <p>Checking the photo with AI… You can select a category now.</p>
+          </div>
+
+          <div id="ph-card" class="panel" style="opacity:0;visibility:hidden">
+            <div id="ph-kick" style="opacity:0">AI Suggested Category</div>
+            <div id="ph-title"><span class="tw" style="opacity:0">Cardboard</span><span class="tw" style="opacity:0">&amp;</span><span class="tw" style="opacity:0">Cartons</span></div>
+            <div id="ph-code" style="opacity:0">DRY_CARDBOARD</div>
+            <div id="ph-meta" style="opacity:0">Confidence: 91%  ·  Mapping: Full</div>
+            <div id="ph-ok" class="btn" style="opacity:0"><span id="ph-ok-a">Confirm suggestion</span><span id="ph-ok-b" style="opacity:0">Suggestion selected ✓</span></div>
+            <div id="ph-other" class="btn" style="opacity:0">Select another category</div>
+          </div>
+
+          <div id="ph-red" class="panel" style="opacity:0;visibility:hidden">
+            <h3>RDF / Rejected — AI unable to separately classify this item</h3>
+            <p>Select the correct category from the full list below.</p>
+          </div>
+
+          <div id="ph-list" data-layout-allow-overflow>
+            <h4>Dry Waste</h4>
+            <div class="row"><i></i>Paper Cardboard</div>
+            <div class="row" id="row-sel"><i id="row-dot"></i>Cardboard &amp; Cartons</div>
+            <div class="row"><i></i>Rags</div>
+            <div class="row"><i></i>Rubber</div>
+            <div class="row"><i></i>Wood / Furniture</div>
+            <div class="row"><i></i>Discarded Clothing</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg id="ph-cursor" class="clip" data-start="6.5" data-duration="3.3" data-track-index="1" viewBox="0 0 44 44" data-layout-ignore>
+      <path d="M6 4 L6 34 L14 27 L19 39 L25 36 L20 25 L31 25 Z" fill="#171717" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const E = "power3.out";
+
+    // Scene 2: phone enters on the 4.23 s strong cue (local 0). beat-locked: 4.23s
+    tl.fromTo("#ph-in", { x: 900, opacity: 0, filter: "blur(14px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.75, ease: "expo.out" }, 0);
+    tl.fromTo("#ph-status", { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.35, ease: E }, 0.45);
+    tl.fromTo("#ph-spin", { rotation: 0 }, { rotation: 1080, duration: 3.75, ease: "none" }, 0.45);
+
+    // beat-grid: boxes land on 5.28 / 5.80 / 6.34 s (local 1.05 / 1.57 / 2.11)
+    [["#det1", 1.05], ["#det2", 1.57], ["#det3", 2.11]].forEach(([s, t]) =>
+      tl.fromTo(s, { opacity: 0, scale: 0.92, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.25, ease: E }, t));
+
+    // status out, suggestion card in. beat-locked: 8.44s (local 4.21)
+    tl.to("#ph-status", { autoAlpha: 0, filter: "blur(6px)", duration: 0.15, ease: "power3.in" }, 4.04);
+    tl.fromTo("#ph-card", { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "expo.out" }, 4.21);
+    tl.fromTo("#ph-list", { y: 0 }, { y: 220, duration: 0.4, ease: "expo.out" }, 4.21);
+    tl.to("#det2, #det3", { opacity: 0.45, duration: 0.3, ease: "power2.out" }, 4.4);
+    // card lines, one by one on the beat grid: 8.44 / 8.96 / 9.50 / 10.01 s
+    tl.fromTo("#ph-kick", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 4.25);
+    tl.fromTo(".tw", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: E, stagger: 0.07 }, 4.73);
+    tl.fromTo("#ph-code", { opacity: 0, filter: "blur(5px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: E }, 5.27);
+    tl.fromTo("#ph-meta", { opacity: 0, filter: "blur(5px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: E }, 5.4);
+    tl.fromTo("#ph-ok", { opacity: 0, scale: 0.96, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.3, ease: E }, 5.78);
+    tl.fromTo("#ph-other", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: E }, 5.9);
+
+    // punch-in on the card so the UI text is readable: ~1.4x around the card (ph coords 270,475)
+    tl.set("#ph-in", { transformOrigin: "270px 475px" }, 0);
+    tl.fromTo("#ph-in", { scale: 1 }, { scale: 1.4, duration: 0.6, ease: "power2.inOut" }, 4.0);
+    // simulated tap on Confirm. beat-locked: 12.65s (local 8.42)
+    const TIP = { x: 1330 - 6, y: 686 - 4 };
+    tl.set("#ph-cursor", { x: 1740, y: 880, scale: 1, transformOrigin: "6px 4px" }, 0);
+    tl.fromTo("#ph-cursor", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 6.5);
+    tl.to("#ph-cursor", { x: TIP.x, y: TIP.y, duration: 1.85, ease: "power2.inOut" }, 6.5);
+    tl.to("#ph-cursor", { scale: 0.86, duration: 0.07, ease: "power2.in" }, 8.35);
+    tl.to("#ph-cursor", { scale: 1, duration: 0.18, ease: "power2.out" }, 8.42);
+    tl.to("#ph-ok", { backgroundColor: "#166534", duration: 0.08, ease: "none" }, 8.42);
+    tl.to("#ph-ok-a", { opacity: 0, duration: 0.08, ease: "none" }, 8.42);
+    tl.to("#ph-ok-b", { opacity: 1, duration: 0.12, ease: "none" }, 8.46);
+    tl.to("#row-sel", { backgroundColor: "#dcfce7", borderColor: "#15803d", duration: 0.2, ease: "power2.out" }, 8.5);
+    tl.to("#row-dot", { backgroundColor: "#15803d", borderColor: "#15803d", duration: 0.2, ease: "power2.out" }, 8.5);
+    tl.to("#ph-cursor", { opacity: 0, duration: 0.3, ease: "power2.in" }, 9.2);
+
+    // new photo: the previous selection is cleared
+    tl.to("#row-sel", { backgroundColor: "#ffffff", borderColor: "#e5e5e5", duration: 0.13, ease: "none" }, 9.99);
+    tl.to("#row-dot", { backgroundColor: "#ffffff", borderColor: "#a3a3a3", duration: 0.13, ease: "none" }, 9.99);
+    // Scene 4: blur swap to the refusal. beat-locked: 14.22s (local 9.99)
+    tl.to("#ph-card", { autoAlpha: 0, filter: "blur(6px)", duration: 0.13, ease: "power3.in" }, 9.86);
+    tl.to("#ph-photo1", { autoAlpha: 0, duration: 0.13, ease: "power2.in" }, 9.86);
+    tl.fromTo("#ph-photo2", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.13, ease: "power2.out" }, 9.99);
+    tl.fromTo("#ph-red", { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: "expo.out" }, 9.99);
+    tl.to("#ph-list", { y: 98, duration: 0.4, ease: "expo.out" }, 9.99);
+    [["#det4", 10.15], ["#det5", 10.27], ["#det6", 10.39]].forEach(([s, t]) =>
+      tl.fromTo(s, { opacity: 0, scale: 0.92, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.22, ease: E }, t));
+
+    window.__timelines["phone"] = tl;
+  </script>
+</template>

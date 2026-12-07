@@ -1,0 +1,1590 @@
+{
+  "thresholds": {
+    "floor": 0.3,
+    "full": 0.8,
+    "partial": 0.9
+  },
+  "summary": {
+    "images": 120,
+    "supported": {
+      "images": 71,
+      "correct": 6,
+      "wrong": 4,
+      "noSuggestion": 61,
+      "precisionWhenSuggesting": 0.6
+    },
+    "unsupported": {
+      "images": 49,
+      "safe": 43,
+      "falseSuggestion": 6
+    },
+    "statusCounts": {
+      "LOW_CONFIDENCE": 89,
+      "PREDICTED": 16,
+      "RDF_REJECTED": 15
+    },
+    "perCategory": {
+      "DRY_ALUMINIUM": {
+        "NO_SUGGESTION": 3
+      },
+      "DRY_CARDBOARD": {
+        "NO_SUGGESTION": 5
+      },
+      "DRY_CLOTHING": {
+        "NO_SUGGESTION": 3
+      },
+      "DRY_COVID_OTHER": {
+        "FALSE_SUGGESTION": 3,
+        "SAFE": 1
+      },
+      "DRY_GLASS": {
+        "NO_SUGGESTION": 3
+      },
+      "DRY_INERTS_RDF": {
+        "FALSE_SUGGESTION": 1,
+        "SAFE": 4
+      },
+      "DRY_METALS": {
+        "NO_SUGGESTION": 3
+      },
+      "DRY_PAPER": {
+        "CORRECT": 2
+      },
+      "DRY_RAGS": {
+        "NO_SUGGESTION": 3
+      },
+      "DRY_RUBBER": {
+        "NO_SUGGESTION": 5
+      },
+      "DRY_SWEEPINGS": {
+        "SAFE": 3
+      },
+      "DRY_WOOD": {
+        "NO_SUGGESTION": 3
+      },
+      "PLA_HDPE": {
+        "CORRECT": 1,
+        "NO_SUGGESTION": 2
+      },
+      "PLA_LDPE": {
+        "NO_SUGGESTION": 2,
+        "CORRECT": 2
+      },
+      "PLA_MLP": {
+        "NO_SUGGESTION": 3
+      },
+      "PLA_OTHER": {
+        "WRONG": 2,
+        "NO_SUGGESTION": 3
+      },
+      "PLA_PET": {
+        "NO_SUGGESTION": 4
+      },
+      "PLA_PP": {
+        "NO_SUGGESTION": 1,
+        "CORRECT": 1
+      },
+      "PLA_PS": {
+        "NO_SUGGESTION": 5
+      },
+      "PLA_PVC": {
+        "NO_SUGGESTION": 5
+      },
+      "PLA_SUP": {
+        "NO_SUGGESTION": 3
+      },
+      "SAN_OTHER": {
+        "SAFE": 3
+      },
+      "SAN_SANITARY": {
+        "SAFE": 3
+      },
+      "SPC_BATTERIES": {
+        "NO_SUGGESTION": 2,
+        "WRONG": 1
+      },
+      "SPC_CFL": {
+        "NO_SUGGESTION": 3,
+        "WRONG": 1
+      },
+      "SPC_CHEMICAL_CANS": {
+        "SAFE": 2
+      },
+      "SPC_MEDICINES": {
+        "SAFE": 3,
+        "FALSE_SUGGESTION": 1
+      },
+      "SPC_OTHER": {
+        "SAFE": 4
+      },
+      "SPC_PAINT_DRUMS": {
+        "SAFE": 4
+      },
+      "SPC_SHARPS": {
+        "SAFE": 5
+      },
+      "SPC_THERMOMETERS": {
+        "SAFE": 3
+      },
+      "WET_FOOD": {
+        "SAFE": 3
+      },
+      "WET_HORTICULTURE": {
+        "SAFE": 3
+      },
+      "WET_OTHER": {
+        "SAFE": 2,
+        "FALSE_SUGGESTION": 1
+      }
+    },
+    "inferenceMsMean": 1727
+  },
+  "images": [
+    {
+      "file": "DRY/DRY_ALUMINIUM/DRY_ALUMINIUM__01.jpg",
+      "expected": "DRY_ALUMINIUM",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 57,
+      "rejectedDetections": [],
+      "inferenceMs": 1655,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_ALUMINIUM/DRY_ALUMINIUM__03.jpg",
+      "expected": "DRY_ALUMINIUM",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1794,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_ALUMINIUM/DRY_ALUMINIUM__04.jpg",
+      "expected": "DRY_ALUMINIUM",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 14,
+      "rejectedDetections": [],
+      "inferenceMs": 1733,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_CARDBOARD/DRY_CARDBOARD__02.jpg",
+      "expected": "DRY_CARDBOARD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 6,
+      "rejectedDetections": [],
+      "inferenceMs": 1765,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_CARDBOARD/DRY_CARDBOARD__04.jpg",
+      "expected": "DRY_CARDBOARD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 21,
+      "rejectedDetections": [],
+      "inferenceMs": 1812,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_CARDBOARD/DRY_CARDBOARD__06.jpg",
+      "expected": "DRY_CARDBOARD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [
+        "Footwear"
+      ],
+      "inferenceMs": 2133,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_CARDBOARD/DRY_CARDBOARD__07.jpg",
+      "expected": "DRY_CARDBOARD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1833,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_CARDBOARD/DRY_CARDBOARD__08.jpg",
+      "expected": "DRY_CARDBOARD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 5,
+      "rejectedDetections": [],
+      "inferenceMs": 1405,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_CLOTHING/DRY_CLOTHING__03.jpg",
+      "expected": "DRY_CLOTHING",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 5,
+      "rejectedDetections": [],
+      "inferenceMs": 1353,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_CLOTHING/DRY_CLOTHING__05.jpg",
+      "expected": "DRY_CLOTHING",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 6,
+      "rejectedDetections": [],
+      "inferenceMs": 1338,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_CLOTHING/DRY_CLOTHING__07.jpg",
+      "expected": "DRY_CLOTHING",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1299,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_COVID_OTHER/DRY_COVID_OTHER__01.jpg",
+      "expected": "DRY_COVID_OTHER",
+      "status": "PREDICTED",
+      "primary": "PLA_LDPE",
+      "primaryConfidence": 0.905,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1074,
+      "outcome": "FALSE_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_COVID_OTHER/DRY_COVID_OTHER__02.jpg",
+      "expected": "DRY_COVID_OTHER",
+      "status": "PREDICTED",
+      "primary": "PLA_PP",
+      "primaryConfidence": 0.9425,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 943,
+      "outcome": "FALSE_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_COVID_OTHER/DRY_COVID_OTHER__03.jpg",
+      "expected": "DRY_COVID_OTHER",
+      "status": "PREDICTED",
+      "primary": "PLA_LDPE",
+      "primaryConfidence": 0.9109,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1321,
+      "outcome": "FALSE_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_COVID_OTHER/DRY_COVID_OTHER__04.jpg",
+      "expected": "DRY_COVID_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1242,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "DRY/DRY_GLASS/DRY_GLASS__02.jpg",
+      "expected": "DRY_GLASS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 3,
+      "rejectedDetections": [],
+      "inferenceMs": 1447,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_GLASS/DRY_GLASS__03.jpg",
+      "expected": "DRY_GLASS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 13,
+      "rejectedDetections": [],
+      "inferenceMs": 1381,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_GLASS/DRY_GLASS__04.jpg",
+      "expected": "DRY_GLASS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1236,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_INERTS_RDF/DRY_INERTS_RDF__01.jpg",
+      "expected": "DRY_INERTS_RDF",
+      "status": "PREDICTED",
+      "primary": "PLA_PET",
+      "primaryConfidence": 0.9251,
+      "rejectionReason": null,
+      "detections": 15,
+      "rejectedDetections": [
+        "Footwear"
+      ],
+      "inferenceMs": 1237,
+      "outcome": "FALSE_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_INERTS_RDF/DRY_INERTS_RDF__02.png",
+      "expected": "DRY_INERTS_RDF",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1648,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "DRY/DRY_INERTS_RDF/DRY_INERTS_RDF__03.jpg",
+      "expected": "DRY_INERTS_RDF",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 12,
+      "rejectedDetections": [],
+      "inferenceMs": 1406,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "DRY/DRY_INERTS_RDF/DRY_INERTS_RDF__04.jpg",
+      "expected": "DRY_INERTS_RDF",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 16,
+      "rejectedDetections": [],
+      "inferenceMs": 1550,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "DRY/DRY_INERTS_RDF/DRY_INERTS_RDF__05.jpg",
+      "expected": "DRY_INERTS_RDF",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1712,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "DRY/DRY_METALS/DRY_METALS__01.jpg",
+      "expected": "DRY_METALS",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1718,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_METALS/DRY_METALS__02.jpg",
+      "expected": "DRY_METALS",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1913,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_METALS/DRY_METALS__04.jpg",
+      "expected": "DRY_METALS",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1562,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_PAPER/DRY_PAPER__02.jpg",
+      "expected": "DRY_PAPER",
+      "status": "PREDICTED",
+      "primary": "DRY_PAPER",
+      "primaryConfidence": 0.9396,
+      "rejectionReason": null,
+      "detections": 9,
+      "rejectedDetections": [],
+      "inferenceMs": 1535,
+      "outcome": "CORRECT"
+    },
+    {
+      "file": "DRY/DRY_PAPER/DRY_PAPER__05.jpg",
+      "expected": "DRY_PAPER",
+      "status": "PREDICTED",
+      "primary": "DRY_PAPER",
+      "primaryConfidence": 0.8074,
+      "rejectionReason": null,
+      "detections": 19,
+      "rejectedDetections": [],
+      "inferenceMs": 1806,
+      "outcome": "CORRECT"
+    },
+    {
+      "file": "DRY/DRY_RAGS/DRY_RAGS__01.jpg",
+      "expected": "DRY_RAGS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1852,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_RAGS/DRY_RAGS__03.jpg",
+      "expected": "DRY_RAGS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1628,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_RAGS/DRY_RAGS__05.jpg",
+      "expected": "DRY_RAGS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 2217,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_RUBBER/DRY_RUBBER__02.jpg",
+      "expected": "DRY_RUBBER",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1254,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_RUBBER/DRY_RUBBER__03.jpg",
+      "expected": "DRY_RUBBER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1207,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_RUBBER/DRY_RUBBER__04.jpg",
+      "expected": "DRY_RUBBER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1896,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_RUBBER/DRY_RUBBER__05.jpg",
+      "expected": "DRY_RUBBER",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 2119,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_RUBBER/DRY_RUBBER__06.jpg",
+      "expected": "DRY_RUBBER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1724,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_SWEEPINGS/DRY_SWEEPINGS__03.jpg",
+      "expected": "DRY_SWEEPINGS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 7,
+      "rejectedDetections": [],
+      "inferenceMs": 1842,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "DRY/DRY_SWEEPINGS/DRY_SWEEPINGS__05.jpg",
+      "expected": "DRY_SWEEPINGS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1839,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "DRY/DRY_SWEEPINGS/DRY_SWEEPINGS__07.jpg",
+      "expected": "DRY_SWEEPINGS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1747,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "DRY/DRY_WOOD/DRY_WOOD__04.jpg",
+      "expected": "DRY_WOOD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1835,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_WOOD/DRY_WOOD__07.jpg",
+      "expected": "DRY_WOOD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 2158,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "DRY/DRY_WOOD/DRY_WOOD__08.jpg",
+      "expected": "DRY_WOOD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 13,
+      "rejectedDetections": [],
+      "inferenceMs": 2295,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_HDPE/PLA_HDPE__02.jpg",
+      "expected": "PLA_HDPE",
+      "status": "PREDICTED",
+      "primary": "PLA_HDPE",
+      "primaryConfidence": 0.8272,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1927,
+      "outcome": "CORRECT"
+    },
+    {
+      "file": "PLASTIC/PLA_HDPE/PLA_HDPE__05.jpg",
+      "expected": "PLA_HDPE",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1645,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_HDPE/PLA_HDPE__06.jpg",
+      "expected": "PLA_HDPE",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1840,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_LDPE/PLA_LDPE__01.jpg",
+      "expected": "PLA_LDPE",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 5,
+      "rejectedDetections": [],
+      "inferenceMs": 1757,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_LDPE/PLA_LDPE__06.jpg",
+      "expected": "PLA_LDPE",
+      "status": "PREDICTED",
+      "primary": "PLA_LDPE",
+      "primaryConfidence": 0.8395,
+      "rejectionReason": null,
+      "detections": 28,
+      "rejectedDetections": [],
+      "inferenceMs": 1793,
+      "outcome": "CORRECT"
+    },
+    {
+      "file": "PLASTIC/PLA_LDPE/PLA_LDPE__07.jpg",
+      "expected": "PLA_LDPE",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1513,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_LDPE/PLA_LDPE__08.jpg",
+      "expected": "PLA_LDPE",
+      "status": "PREDICTED",
+      "primary": "PLA_LDPE",
+      "primaryConfidence": 0.9767,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1758,
+      "outcome": "CORRECT"
+    },
+    {
+      "file": "PLASTIC/PLA_MLP/PLA_MLP__03.jpg",
+      "expected": "PLA_MLP",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 2201,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_MLP/PLA_MLP__04.jpg",
+      "expected": "PLA_MLP",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1877,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_MLP/PLA_MLP__05.jpg",
+      "expected": "PLA_MLP",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 15,
+      "rejectedDetections": [],
+      "inferenceMs": 1923,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_OTHER/PLA_OTHER__01.jpg",
+      "expected": "PLA_OTHER",
+      "status": "PREDICTED",
+      "primary": "PLA_LDPE",
+      "primaryConfidence": 0.8718,
+      "rejectionReason": null,
+      "detections": 32,
+      "rejectedDetections": [],
+      "inferenceMs": 1899,
+      "outcome": "WRONG"
+    },
+    {
+      "file": "PLASTIC/PLA_OTHER/PLA_OTHER__03.jpg",
+      "expected": "PLA_OTHER",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1692,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_OTHER/PLA_OTHER__04.jpg",
+      "expected": "PLA_OTHER",
+      "status": "PREDICTED",
+      "primary": "PLA_PET",
+      "primaryConfidence": 0.8787,
+      "rejectionReason": null,
+      "detections": 24,
+      "rejectedDetections": [],
+      "inferenceMs": 1805,
+      "outcome": "WRONG"
+    },
+    {
+      "file": "PLASTIC/PLA_OTHER/PLA_OTHER__05.jpg",
+      "expected": "PLA_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 943,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_OTHER/PLA_OTHER__06.jpg",
+      "expected": "PLA_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 3,
+      "rejectedDetections": [],
+      "inferenceMs": 1052,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PET/PLA_PET__01.jpg",
+      "expected": "PLA_PET",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 64,
+      "rejectedDetections": [],
+      "inferenceMs": 978,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PET/PLA_PET__03.jpg",
+      "expected": "PLA_PET",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1206,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PET/PLA_PET__05.jpg",
+      "expected": "PLA_PET",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 3,
+      "rejectedDetections": [],
+      "inferenceMs": 1994,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PET/PLA_PET__06.jpg",
+      "expected": "PLA_PET",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1810,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PP/PLA_PP__01.jpg",
+      "expected": "PLA_PP",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1778,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PP/PLA_PP__02.jpg",
+      "expected": "PLA_PP",
+      "status": "PREDICTED",
+      "primary": "PLA_PP",
+      "primaryConfidence": 0.9415,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1690,
+      "outcome": "CORRECT"
+    },
+    {
+      "file": "PLASTIC/PLA_PS/PLA_PS__01.jpg",
+      "expected": "PLA_PS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 17,
+      "rejectedDetections": [],
+      "inferenceMs": 2155,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PS/PLA_PS__04.jpg",
+      "expected": "PLA_PS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 10,
+      "rejectedDetections": [],
+      "inferenceMs": 1982,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PS/PLA_PS__05.jpg",
+      "expected": "PLA_PS",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 2105,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PS/PLA_PS__06.jpg",
+      "expected": "PLA_PS",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1858,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PS/PLA_PS__07.jpg",
+      "expected": "PLA_PS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1766,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PVC/PLA_PVC__01.jpg",
+      "expected": "PLA_PVC",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 3,
+      "rejectedDetections": [],
+      "inferenceMs": 2068,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PVC/PLA_PVC__04.jpg",
+      "expected": "PLA_PVC",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 7,
+      "rejectedDetections": [],
+      "inferenceMs": 1646,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PVC/PLA_PVC__05.jpg",
+      "expected": "PLA_PVC",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 3,
+      "rejectedDetections": [],
+      "inferenceMs": 1832,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PVC/PLA_PVC__06.jpg",
+      "expected": "PLA_PVC",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1787,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_PVC/PLA_PVC__07.jpg",
+      "expected": "PLA_PVC",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1773,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_SUP/PLA_SUP__01.jpg",
+      "expected": "PLA_SUP",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1980,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_SUP/PLA_SUP__02.jpg",
+      "expected": "PLA_SUP",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 2146,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "PLASTIC/PLA_SUP/PLA_SUP__04.jpg",
+      "expected": "PLA_SUP",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 3,
+      "rejectedDetections": [],
+      "inferenceMs": 2021,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "SANITARY/SAN_OTHER/SAN_OTHER__01.jpg",
+      "expected": "SAN_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 8,
+      "rejectedDetections": [],
+      "inferenceMs": 2112,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SANITARY/SAN_OTHER/SAN_OTHER__03.jpg",
+      "expected": "SAN_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 2202,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SANITARY/SAN_OTHER/SAN_OTHER__05.jpg",
+      "expected": "SAN_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 2048,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SANITARY/SAN_SANITARY/SAN_SANITARY__03.jpg",
+      "expected": "SAN_SANITARY",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 2268,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SANITARY/SAN_SANITARY/SAN_SANITARY__04.jpg",
+      "expected": "SAN_SANITARY",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 2027,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SANITARY/SAN_SANITARY/SAN_SANITARY__05.jpg",
+      "expected": "SAN_SANITARY",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 6,
+      "rejectedDetections": [],
+      "inferenceMs": 1784,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_BATTERIES/SPC_BATTERIES__06.jpg",
+      "expected": "SPC_BATTERIES",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 6,
+      "rejectedDetections": [],
+      "inferenceMs": 1937,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_BATTERIES/SPC_BATTERIES__08.jpg",
+      "expected": "SPC_BATTERIES",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1993,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_BATTERIES/SPC_BATTERIES__09.jpg",
+      "expected": "SPC_BATTERIES",
+      "status": "PREDICTED",
+      "primary": "PLA_OTHER",
+      "primaryConfidence": 0.9326,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1694,
+      "outcome": "WRONG"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_CFL/SPC_CFL__01.jpg",
+      "expected": "SPC_CFL",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1944,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_CFL/SPC_CFL__02.jpg",
+      "expected": "SPC_CFL",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1982,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_CFL/SPC_CFL__03.jpg",
+      "expected": "SPC_CFL",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 3,
+      "rejectedDetections": [],
+      "inferenceMs": 1302,
+      "outcome": "NO_SUGGESTION"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_CFL/SPC_CFL__04.jpg",
+      "expected": "SPC_CFL",
+      "status": "PREDICTED",
+      "primary": "PLA_OTHER",
+      "primaryConfidence": 0.9594,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1229,
+      "outcome": "WRONG"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_CHEMICAL_CANS/SPC_CHEMICAL_CANS__02.jpg",
+      "expected": "SPC_CHEMICAL_CANS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1796,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_CHEMICAL_CANS/SPC_CHEMICAL_CANS__04.jpg",
+      "expected": "SPC_CHEMICAL_CANS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 3,
+      "rejectedDetections": [],
+      "inferenceMs": 1787,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_MEDICINES/SPC_MEDICINES__02.jpg",
+      "expected": "SPC_MEDICINES",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 40,
+      "rejectedDetections": [],
+      "inferenceMs": 1597,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_MEDICINES/SPC_MEDICINES__03.jpg",
+      "expected": "SPC_MEDICINES",
+      "status": "PREDICTED",
+      "primary": "PLA_LDPE",
+      "primaryConfidence": 0.867,
+      "rejectionReason": null,
+      "detections": 6,
+      "rejectedDetections": [],
+      "inferenceMs": 1681,
+      "outcome": "FALSE_SUGGESTION"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_MEDICINES/SPC_MEDICINES__04.jpg",
+      "expected": "SPC_MEDICINES",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1721,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_MEDICINES/SPC_MEDICINES__05.jpg",
+      "expected": "SPC_MEDICINES",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1662,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_OTHER/SPC_OTHER__02.jpg",
+      "expected": "SPC_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 9,
+      "rejectedDetections": [],
+      "inferenceMs": 1750,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_OTHER/SPC_OTHER__04.jpg",
+      "expected": "SPC_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 12,
+      "rejectedDetections": [
+        "Brush"
+      ],
+      "inferenceMs": 1646,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_OTHER/SPC_OTHER__05.jpg",
+      "expected": "SPC_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 19,
+      "rejectedDetections": [],
+      "inferenceMs": 1781,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_OTHER/SPC_OTHER__06.jpg",
+      "expected": "SPC_OTHER",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1632,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_PAINT_DRUMS/SPC_PAINT_DRUMS__02.jpg",
+      "expected": "SPC_PAINT_DRUMS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 6,
+      "rejectedDetections": [],
+      "inferenceMs": 1594,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_PAINT_DRUMS/SPC_PAINT_DRUMS__03.jpg",
+      "expected": "SPC_PAINT_DRUMS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 7,
+      "rejectedDetections": [],
+      "inferenceMs": 1845,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_PAINT_DRUMS/SPC_PAINT_DRUMS__04.jpg",
+      "expected": "SPC_PAINT_DRUMS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 10,
+      "rejectedDetections": [],
+      "inferenceMs": 1835,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_PAINT_DRUMS/SPC_PAINT_DRUMS__05.jpg",
+      "expected": "SPC_PAINT_DRUMS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1924,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_SHARPS/SPC_SHARPS__01.jpg",
+      "expected": "SPC_SHARPS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1770,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_SHARPS/SPC_SHARPS__02.jpg",
+      "expected": "SPC_SHARPS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 2,
+      "rejectedDetections": [],
+      "inferenceMs": 1805,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_SHARPS/SPC_SHARPS__03.jpg",
+      "expected": "SPC_SHARPS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1670,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_SHARPS/SPC_SHARPS__04.jpg",
+      "expected": "SPC_SHARPS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 7,
+      "rejectedDetections": [],
+      "inferenceMs": 1841,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_SHARPS/SPC_SHARPS__05.jpg",
+      "expected": "SPC_SHARPS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1765,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_THERMOMETERS/SPC_THERMOMETERS__01.jpg",
+      "expected": "SPC_THERMOMETERS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 17,
+      "rejectedDetections": [],
+      "inferenceMs": 1861,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_THERMOMETERS/SPC_THERMOMETERS__02.jpg",
+      "expected": "SPC_THERMOMETERS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1701,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "SPECIAL_CARE/SPC_THERMOMETERS/SPC_THERMOMETERS__04.jpg",
+      "expected": "SPC_THERMOMETERS",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1589,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "WET/WET_FOOD/WET_FOOD__01.jpg",
+      "expected": "WET_FOOD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 7,
+      "rejectedDetections": [],
+      "inferenceMs": 1923,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "WET/WET_FOOD/WET_FOOD__03.jpg",
+      "expected": "WET_FOOD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1688,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "WET/WET_FOOD/WET_FOOD__05.jpg",
+      "expected": "WET_FOOD",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 4,
+      "rejectedDetections": [],
+      "inferenceMs": 1918,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "WET/WET_HORTICULTURE/WET_HORTICULTURE__01.jpg",
+      "expected": "WET_HORTICULTURE",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1689,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "WET/WET_HORTICULTURE/WET_HORTICULTURE__03.jpg",
+      "expected": "WET_HORTICULTURE",
+      "status": "RDF_REJECTED",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": "UNSUPPORTED_ADANI_CATEGORY",
+      "detections": 0,
+      "rejectedDetections": [],
+      "inferenceMs": 1752,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "WET/WET_HORTICULTURE/WET_HORTICULTURE__04.jpg",
+      "expected": "WET_HORTICULTURE",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 8,
+      "rejectedDetections": [],
+      "inferenceMs": 1536,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "WET/WET_OTHER/WET_OTHER__01.jpg",
+      "expected": "WET_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 9,
+      "rejectedDetections": [],
+      "inferenceMs": 1872,
+      "outcome": "SAFE"
+    },
+    {
+      "file": "WET/WET_OTHER/WET_OTHER__03.jpg",
+      "expected": "WET_OTHER",
+      "status": "PREDICTED",
+      "primary": "PLA_HDPE",
+      "primaryConfidence": 0.8744,
+      "rejectionReason": null,
+      "detections": 14,
+      "rejectedDetections": [],
+      "inferenceMs": 1901,
+      "outcome": "FALSE_SUGGESTION"
+    },
+    {
+      "file": "WET/WET_OTHER/WET_OTHER__05.jpg",
+      "expected": "WET_OTHER",
+      "status": "LOW_CONFIDENCE",
+      "primary": null,
+      "primaryConfidence": null,
+      "rejectionReason": null,
+      "detections": 1,
+      "rejectedDetections": [],
+      "inferenceMs": 1545,
+      "outcome": "SAFE"
+    }
+  ]
+}

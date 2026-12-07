@@ -1,0 +1,98 @@
+* MySQL 8 (docker) on 127.0.0.1:33071
+* model service (Gunicorn, 4 workers x 7 threads) on 127.0.0.1:8611
+* stand-in backend on http://127.0.0.1:5055/aiml/adanibackend
+
+=== Python smoke test: model service UP ===
+
+1. Services up
+  [PASS] stand-in backend answers under /aiml/adanibackend
+  [PASS] model service /health  ({"mappingVersion": "adani-cn50-2026.12.1", "modelVersion": "circularnet-v1-onnx@cd8256350a44", "provider": "CPUExecutionProvider", "status": "ok", "thresholds":)
+  [PASS] route is not reachable without the prefix  (HTTP 404)
+
+2. Authentication
+  [PASS] no JWT -> 401  (HTTP 401)
+  [PASS] forged JWT -> 401  (HTTP 401)
+  [PASS] status route with JWT -> enabled  ({"enabled": true})
+  [PASS] model service refuses a caller without the service key  (HTTP 401)
+
+3. Upload validation
+  [PASS] empty image -> 400  (HTTP 400 {'error': {'code': 'VALIDATION_ERROR', 'message': 'the image is empty'}})
+  [PASS] text file -> 415  (HTTP 415)
+  [PASS] corrupt JPEG -> 400 INVALID_IMAGE  (HTTP 400 {"error": {"code": "INVALID_IMAGE", "message": "The photo could not be read as an image."}})
+  [PASS] image over 10 MB -> 413  (HTTP 413)
+  [PASS] error bodies leak no service URL or key
+
+4. Known sample (Google's conveyor image)
+  [PASS] conveyor_raw.png -> PREDICTED DRY_ALUMINIUM  (13 objects, 290 ms)
+  [PASS] correlation ids echoed
+
+5. Sample photos
+     cardboard.jpg          PREDICTED       DRY_CARDBOARD     8 objects   280 ms
+     conveyor2.jpg          PREDICTED       PLA_LDPE          7 objects   266 ms
+     conveyor_docs.png      PREDICTED       DRY_ALUMINIUM    23 objects   284 ms
+     conveyor_raw.png       PREDICTED       DRY_ALUMINIUM    13 objects   264 ms
+     glass_bottles.jpg      PREDICTED       PLA_PET          13 objects   255 ms
+     mixed_waste.jpg        PREDICTED       PLA_LDPE         12 objects   255 ms
+     plastic_bottles.jpg    LOW_CONFIDENCE  None              4 objects   254 ms
+  [PASS] all sample photos answered 200
+
+6. All 120 test-set photos through the HTTP path
+  [PASS] 120 photos answered 200  (120 of 120)
+  [PASS] contract rules hold on every response  (no PREDICTED without a supported code, no DRY_INERTS_RDF, boxes in [0,1])
+  [PASS] HTTP results identical to the offline evaluation  (status and suggestion match for 120 of 120)
+     statuses {'PREDICTED': 67, 'LOW_CONFIDENCE': 38, 'RDF_REJECTED': 15}; latency ms {'mean': 237, 'p50': 240, 'p95': 271, 'max': 325}
+
+7. Bursts of simultaneous photos (backend timeout is 6.0s)
+  [PASS] 8 simultaneous photos all 200, slowest under the 6.0s timeout  (codes [200], wall 738 ms, slowest 718 ms)
+  [PASS] 16 simultaneous photos all 200, slowest under the 6.0s timeout  (codes [200], wall 1294 ms, slowest 1276 ms)
+
+8. Sync with the optional AI audit (MySQL)
+  [PASS] batch submit -> HTTP 207  (HTTP 207)
+  [PASS] every entry CREATED, AI never failed an entry  (accept:CREATED, override:CREATED, lie:CREATED, rdf:CREATED, mismatch:CREATED, invalid:CREATED, old:CREATED)
+  [PASS] audit stored for accept / override / server-recomputed cases
+  [PASS] audit for a different category dropped with a warning  (ai_classification ignored: confirmed_category_code does not match the entry's category)
+  [PASS] RDF_REJECTED as a category dropped with a warning  (ai_classification ignored: confirmed_category_code has an unknown value)
+  [PASS] entry from an older app (no AI field) accepted
+  [PASS] RDF_REJECTED photo: operator's manual DRY_INERTS_RDF entry + audit stored
+  [PASS] retried batch is idempotent (DUPLICATE, same ids)
+  [PASS] since_seq pull returns the entries
+  [PASS] GET enrichment: accepted -> ACCEPTED_SUGGESTION
+  [PASS] GET enrichment: override -> OVERRODE_SUGGESTION, overrode=true
+  [PASS] server ignored the client's false 'ACCEPTED' claim  (OVERRODE_SUGGESTION)
+  [PASS] entry category stays the operator's, not the AI's
+  [PASS] RDF_REJECTED audit: no suggestion, MANUAL_NO_SUGGESTION
+  [PASS] no audit on entries whose audit was dropped or absent
+
+main: 35 passed, 0 failed -> /home/ubuntu/workspace/coe/Adani_Waste_Detection_Model/local_test/results/main.json
+
+=== App TypeScript live test: model service UP ===
+    ✓ predicts a real photo through the Redux thunk, renders it, and syncs the accepted decision (366 ms)
+    ✓ an override is stored as OVERRODE_SUGGESTION with the operator category on the entry (289 ms)
+    ✓ an RDF/Rejected photo shows the rejected panel and the operator records it manually (303 ms)
+    ✓ an expired or wrong login gives an error result, never a crash, and the list stays usable (7 ms)
+    ○ skipped the app shows "unavailable" quickly and the entry is still recorded manually
+Tests:       1 skipped, 4 passed, 5 total
+
+=== stopping the model service (outage) ===
+=== Python smoke test: model service DOWN ===
+
+1. Model service stopped
+  [PASS] classification -> 503 AI_UNAVAILABLE  (HTTP 503 in 7 ms)
+  [PASS] fails fast (under 2 s)  (7 ms)
+  [PASS] no service URL or key in the error
+
+2. Recording still works while AI is down
+  [PASS] entry recorded without AI -> 207 CREATED
+
+outage: 4 passed, 0 failed -> /home/ubuntu/workspace/coe/Adani_Waste_Detection_Model/local_test/results/outage.json
+
+=== App TypeScript live test: model service DOWN ===
+    ○ skipped predicts a real photo through the Redux thunk, renders it, and syncs the accepted decision
+    ○ skipped an override is stored as OVERRODE_SUGGESTION with the operator category on the entry
+    ○ skipped an RDF/Rejected photo shows the rejected panel and the operator records it manually
+    ○ skipped an expired or wrong login gives an error result, never a crash, and the list stays usable
+    ✓ the app shows "unavailable" quickly and the entry is still recorded manually (106 ms)
+Tests:       4 skipped, 1 passed, 5 total
+
+ALL LOCAL CHECKS PASSED
+* stopped

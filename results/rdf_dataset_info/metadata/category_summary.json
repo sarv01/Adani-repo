@@ -1,0 +1,119 @@
+{
+ "total_verified": 56,
+ "target_total": 70,
+ "categories": {
+  "DRY_INERTS_RDF": {
+   "folder": "01_dry_inerts_rdf",
+   "target": 5,
+   "verified": 5,
+   "proxy": 0,
+   "missing": 0,
+   "status": "COMPLETE"
+  },
+  "DRY_SWEEPINGS": {
+   "folder": "02_dry_sweepings",
+   "target": 5,
+   "verified": 4,
+   "proxy": 1,
+   "missing": 1,
+   "status": "INCOMPLETE"
+  },
+  "DRY_COVID_OTHER": {
+   "folder": "03_dry_covid_other",
+   "target": 5,
+   "verified": 5,
+   "proxy": 0,
+   "missing": 0,
+   "status": "COMPLETE"
+  },
+  "WET_FOOD": {
+   "folder": "04_wet_food",
+   "target": 5,
+   "verified": 3,
+   "proxy": 1,
+   "missing": 2,
+   "status": "INCOMPLETE"
+  },
+  "WET_HORTICULTURE": {
+   "folder": "05_wet_horticulture",
+   "target": 5,
+   "verified": 5,
+   "proxy": 0,
+   "missing": 0,
+   "status": "COMPLETE"
+  },
+  "WET_OTHER": {
+   "folder": "06_wet_other",
+   "target": 5,
+   "verified": 5,
+   "proxy": 0,
+   "missing": 0,
+   "status": "COMPLETE"
+  },
+  "SAN_SANITARY": {
+   "folder": "07_san_sanitary",
+   "target": 5,
+   "verified": 5,
+   "proxy": 0,
+   "missing": 0,
+   "status": "COMPLETE"
+  },
+  "SAN_OTHER": {
+   "folder": "08_san_other",
+   "target": 5,
+   "verified": 0,
+   "proxy": 0,
+   "missing": 5,
+   "status": "PENDING_DEFINITION"
+  },
+  "SPC_PAINT_DRUMS": {
+   "folder": "09_spc_paint_drums",
+   "target": 5,
+   "verified": 5,
+   "proxy": 0,
+   "missing": 0,
+   "status": "COMPLETE"
+  },
+  "SPC_CHEMICAL_CANS": {
+   "folder": "10_spc_chemical_cans",
+   "target": 5,
+   "verified": 5,
+   "proxy": 0,
+   "missing": 0,
+   "status": "COMPLETE"
+  },
+  "SPC_MEDICINES": {
+   "folder": "11_spc_medicines",
+   "target": 5,
+   "verified": 5,
+   "proxy": 0,
+   "missing": 0,
+   "status": "COMPLETE"
+  },
+  "SPC_THERMOMETERS": {
+   "folder": "12_spc_thermometers",
+   "target": 5,
+   "verified": 4,
+   "proxy": 1,
+   "missing": 1,
+   "status": "INCOMPLETE"
+  },
+  "SPC_SHARPS": {
+   "folder": "13_spc_sharps",
+   "target": 5,
+   "verified": 5,
+   "proxy": 0,
+   "missing": 0,
+   "status": "COMPLETE"
+  },
+  "SPC_OTHER": {
+   "folder": "14_spc_other",
+   "target": 5,
+   "verified": 0,
+   "proxy": 0,
+   "missing": 5,
+   "status": "PENDING_DEFINITION"
+  }
+ },
+ "skipped": []
+}

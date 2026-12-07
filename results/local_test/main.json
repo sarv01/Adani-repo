@@ -1,0 +1,395 @@
+{
+  "phase": "main",
+  "ranAt": "2026-12-03T05:24:42.062408+00:00",
+  "passed": 35,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "stand-in backend answers under /aiml/adanibackend",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "model service /health",
+      "ok": true,
+      "detail": "{\"mappingVersion\": \"adani-cn50-2026.12.1\", \"modelVersion\": \"circularnet-v1-onnx@cd8256350a44\", \"provider\": \"CPUExecutionProvider\", \"status\": \"ok\", \"thresholds\":"
+    },
+    {
+      "check": "route is not reachable without the prefix",
+      "ok": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "check": "no JWT -> 401",
+      "ok": true,
+      "detail": "HTTP 401"
+    },
+    {
+      "check": "forged JWT -> 401",
+      "ok": true,
+      "detail": "HTTP 401"
+    },
+    {
+      "check": "status route with JWT -> enabled",
+      "ok": true,
+      "detail": "{\"enabled\": true}"
+    },
+    {
+      "check": "model service refuses a caller without the service key",
+      "ok": true,
+      "detail": "HTTP 401"
+    },
+    {
+      "check": "empty image -> 400",
+      "ok": true,
+      "detail": "HTTP 400 {'error': {'code': 'VALIDATION_ERROR', 'message': 'the image is empty'}}"
+    },
+    {
+      "check": "text file -> 415",
+      "ok": true,
+      "detail": "HTTP 415"
+    },
+    {
+      "check": "corrupt JPEG -> 400 INVALID_IMAGE",
+      "ok": true,
+      "detail": "HTTP 400 {\"error\": {\"code\": \"INVALID_IMAGE\", \"message\": \"The photo could not be read as an image.\"}}"
+    },
+    {
+      "check": "image over 10 MB -> 413",
+      "ok": true,
+      "detail": "HTTP 413"
+    },
+    {
+      "check": "error bodies leak no service URL or key",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "conveyor_raw.png -> PREDICTED DRY_ALUMINIUM",
+      "ok": true,
+      "detail": "13 objects, 290 ms"
+    },
+    {
+      "check": "correlation ids echoed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "all sample photos answered 200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "120 photos answered 200",
+      "ok": true,
+      "detail": "120 of 120"
+    },
+    {
+      "check": "contract rules hold on every response",
+      "ok": true,
+      "detail": "no PREDICTED without a supported code, no DRY_INERTS_RDF, boxes in [0,1]"
+    },
+    {
+      "check": "HTTP results identical to the offline evaluation",
+      "ok": true,
+      "detail": "status and suggestion match for 120 of 120"
+    },
+    {
+      "check": "8 simultaneous photos all 200, slowest under the 6.0s timeout",
+      "ok": true,
+      "detail": "codes [200], wall 738 ms, slowest 718 ms"
+    },
+    {
+      "check": "16 simultaneous photos all 200, slowest under the 6.0s timeout",
+      "ok": true,
+      "detail": "codes [200], wall 1294 ms, slowest 1276 ms"
+    },
+    {
+      "check": "batch submit -> HTTP 207",
+      "ok": true,
+      "detail": "HTTP 207"
+    },
+    {
+      "check": "every entry CREATED, AI never failed an entry",
+      "ok": true,
+      "detail": "accept:CREATED, override:CREATED, lie:CREATED, rdf:CREATED, mismatch:CREATED, invalid:CREATED, old:CREATED"
+    },
+    {
+      "check": "audit stored for accept / override / server-recomputed cases",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "audit for a different category dropped with a warning",
+      "ok": true,
+      "detail": "ai_classification ignored: confirmed_category_code does not match the entry's category"
+    },
+    {
+      "check": "RDF_REJECTED as a category dropped with a warning",
+      "ok": true,
+      "detail": "ai_classification ignored: confirmed_category_code has an unknown value"
+    },
+    {
+      "check": "entry from an older app (no AI field) accepted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "RDF_REJECTED photo: operator's manual DRY_INERTS_RDF entry + audit stored",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "retried batch is idempotent (DUPLICATE, same ids)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "since_seq pull returns the entries",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "GET enrichment: accepted -> ACCEPTED_SUGGESTION",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "GET enrichment: override -> OVERRODE_SUGGESTION, overrode=true",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "server ignored the client's false 'ACCEPTED' claim",
+      "ok": true,
+      "detail": "OVERRODE_SUGGESTION"
+    },
+    {
+      "check": "entry category stays the operator's, not the AI's",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "RDF_REJECTED audit: no suggestion, MANUAL_NO_SUGGESTION",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no audit on entries whose audit was dropped or absent",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "samples": [
+    {
+      "file": "cardboard.jpg",
+      "http": 200,
+      "status": "PREDICTED",
+      "suggestion": "DRY_CARDBOARD",
+      "confidence": 0.9058,
+      "objects": 8,
+      "ms": 280
+    },
+    {
+      "file": "conveyor2.jpg",
+      "http": 200,
+      "status": "PREDICTED",
+      "suggestion": "PLA_LDPE",
+      "confidence": 0.7922,
+      "objects": 7,
+      "ms": 266
+    },
+    {
+      "file": "conveyor_docs.png",
+      "http": 200,
+      "status": "PREDICTED",
+      "suggestion": "DRY_ALUMINIUM",
+      "confidence": 0.9152,
+      "objects": 23,
+      "ms": 284
+    },
+    {
+      "file": "conveyor_raw.png",
+      "http": 200,
+      "status": "PREDICTED",
+      "suggestion": "DRY_ALUMINIUM",
+      "confidence": 0.944,
+      "objects": 13,
+      "ms": 264
+    },
+    {
+      "file": "glass_bottles.jpg",
+      "http": 200,
+      "status": "PREDICTED",
+      "suggestion": "PLA_PET",
+      "confidence": 0.6534,
+      "objects": 13,
+      "ms": 255
+    },
+    {
+      "file": "mixed_waste.jpg",
+      "http": 200,
+      "status": "PREDICTED",
+      "suggestion": "PLA_LDPE",
+      "confidence": 0.6388,
+      "objects": 12,
+      "ms": 255
+    },
+    {
+      "file": "plastic_bottles.jpg",
+      "http": 200,
+      "status": "LOW_CONFIDENCE",
+      "suggestion": null,
+      "confidence": null,
+      "objects": 4,
+      "ms": 254
+    }
+  ],
+  "testSet": {
+    "statusCounts": {
+      "PREDICTED": 67,
+      "LOW_CONFIDENCE": 38,
+      "RDF_REJECTED": 15
+    },
+    "latencyMs": {
+      "mean": 237,
+      "p50": 240,
+      "p95": 271,
+      "max": 325
+    },
+    "mismatches": []
+  },
+  "concurrency": [
+    {
+      "requests": 8,
+      "wallMs": 738,
+      "slowestMs": 718
+    },
+    {
+      "requests": 16,
+      "wallMs": 1294,
+      "slowestMs": 1276
+    }
+  ],
+  "sync": {
+    "uuids": {
+      "accept": "smoke-650c076c-accept",
+      "override": "smoke-650c076c-override",
+      "lie": "smoke-650c076c-lie",
+      "rdf": "smoke-650c076c-rdf",
+      "mismatch": "smoke-650c076c-mismatch",
+      "invalid": "smoke-650c076c-invalid",
+      "old": "smoke-650c076c-old"
+    },
+    "submit": {
+      "smoke-650c076c-accept": {
+        "ai_audit_stored": true,
+        "client_entry_uuid": "smoke-650c076c-accept",
+        "id": 1,
+        "server_seq": 1,
+        "status": "CREATED"
+      },
+      "smoke-650c076c-override": {
+        "ai_audit_stored": true,
+        "client_entry_uuid": "smoke-650c076c-override",
+        "id": 2,
+        "server_seq": 2,
+        "status": "CREATED"
+      },
+      "smoke-650c076c-lie": {
+        "ai_audit_stored": true,
+        "client_entry_uuid": "smoke-650c076c-lie",
+        "id": 3,
+        "server_seq": 3,
+        "status": "CREATED"
+      },
+      "smoke-650c076c-mismatch": {
+        "ai_audit_stored": false,
+        "client_entry_uuid": "smoke-650c076c-mismatch",
+        "id": 4,
+        "server_seq": 4,
+        "status": "CREATED",
+        "warnings": [
+          "ai_classification ignored: confirmed_category_code does not match the entry's category"
+        ]
+      },
+      "smoke-650c076c-invalid": {
+        "ai_audit_stored": false,
+        "client_entry_uuid": "smoke-650c076c-invalid",
+        "id": 5,
+        "server_seq": 5,
+        "status": "CREATED",
+        "warnings": [
+          "ai_classification ignored: confirmed_category_code has an unknown value"
+        ]
+      },
+      "smoke-650c076c-old": {
+        "ai_audit_stored": false,
+        "client_entry_uuid": "smoke-650c076c-old",
+        "id": 6,
+        "server_seq": 6,
+        "status": "CREATED"
+      },
+      "smoke-650c076c-rdf": {
+        "ai_audit_stored": true,
+        "client_entry_uuid": "smoke-650c076c-rdf",
+        "id": 7,
+        "server_seq": 7,
+        "status": "CREATED"
+      }
+    },
+    "pulled": {
+      "accept": {
+        "ai_confidence": 0.944,
+        "classification_status": "PREDICTED",
+        "confirmed_category_code": "DRY_ALUMINIUM",
+        "mapping_status": "FULL",
+        "mapping_version": "adani-cn50-2026.12.1",
+        "model_version": "circularnet-v1-onnx@cd8256350a44",
+        "operator_decision": "ACCEPTED_SUGGESTION",
+        "operator_overrode": false,
+        "rejection_reason": null,
+        "suggested_category_code": "DRY_ALUMINIUM"
+      },
+      "override": {
+        "ai_confidence": 0.944,
+        "classification_status": "PREDICTED",
+        "confirmed_category_code": "DRY_METALS",
+        "mapping_status": "FULL",
+        "mapping_version": "adani-cn50-2026.12.1",
+        "model_version": "circularnet-v1-onnx@cd8256350a44",
+        "operator_decision": "OVERRODE_SUGGESTION",
+        "operator_overrode": true,
+        "rejection_reason": null,
+        "suggested_category_code": "DRY_ALUMINIUM"
+      },
+      "lie": {
+        "ai_confidence": 0.944,
+        "classification_status": "PREDICTED",
+        "confirmed_category_code": "PLA_PET",
+        "mapping_status": "FULL",
+        "mapping_version": "adani-cn50-2026.12.1",
+        "model_version": "circularnet-v1-onnx@cd8256350a44",
+        "operator_decision": "OVERRODE_SUGGESTION",
+        "operator_overrode": true,
+        "rejection_reason": null,
+        "suggested_category_code": "DRY_ALUMINIUM"
+      },
+      "rdf": {
+        "ai_confidence": null,
+        "classification_status": "RDF_REJECTED",
+        "confirmed_category_code": "DRY_INERTS_RDF",
+        "mapping_status": null,
+        "mapping_version": "adani-cn50-2026.12.1",
+        "model_version": "circularnet-v1-onnx@cd8256350a44",
+        "operator_decision": "MANUAL_NO_SUGGESTION",
+        "operator_overrode": false,
+        "rejection_reason": "UNSUPPORTED_ADANI_CATEGORY",
+        "suggested_category_code": null
+      },
+      "mismatch": null,
+      "invalid": null,
+      "old": null
+    }
+  }
+}

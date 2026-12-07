@@ -1,0 +1,696 @@
+{
+  "mappingVersion": "adani-cn50-2026.12.1",
+  "rdfRejectedStatus": "RDF_REJECTED",
+  "aiSupportedCodes": [
+    "DRY_PAPER",
+    "DRY_CARDBOARD",
+    "DRY_WOOD",
+    "DRY_CLOTHING",
+    "DRY_METALS",
+    "DRY_ALUMINIUM",
+    "PLA_PET",
+    "PLA_HDPE",
+    "PLA_LDPE",
+    "PLA_PP",
+    "PLA_PVC",
+    "DRY_RAGS",
+    "DRY_RUBBER",
+    "DRY_GLASS",
+    "PLA_PS",
+    "PLA_OTHER",
+    "PLA_SUP",
+    "PLA_MLP",
+    "SPC_CFL",
+    "SPC_BATTERIES"
+  ],
+  "aiUnsupportedCodes": [
+    "DRY_INERTS_RDF",
+    "DRY_SWEEPINGS",
+    "DRY_COVID_OTHER",
+    "WET_FOOD",
+    "WET_HORTICULTURE",
+    "WET_OTHER",
+    "SAN_SANITARY",
+    "SAN_OTHER",
+    "SPC_PAINT_DRUMS",
+    "SPC_CHEMICAL_CANS",
+    "SPC_MEDICINES",
+    "SPC_THERMOMETERS",
+    "SPC_SHARPS",
+    "SPC_OTHER"
+  ],
+  "categories": [
+    {
+      "code": "DRY_PAPER",
+      "name": "Paper Cardboard",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_CARDBOARD",
+      "name": "Cardboard & Cartons",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_RAGS",
+      "name": "Rags",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_RUBBER",
+      "name": "Rubber",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_WOOD",
+      "name": "Wood / Furniture",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_CLOTHING",
+      "name": "Discarded Clothing",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_METALS",
+      "name": "Metals",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_ALUMINIUM",
+      "name": "Aluminium",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_GLASS",
+      "name": "Glass (all kinds)",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_INERTS_RDF",
+      "name": "Inerts / RDF / Mixed Waste",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_SWEEPINGS",
+      "name": "Sweepings & Inerts",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "DRY_COVID_OTHER",
+      "name": "COVID / Other Waste",
+      "groupCode": "DRY"
+    },
+    {
+      "code": "PLA_PET",
+      "name": "PET",
+      "groupCode": "PLASTIC"
+    },
+    {
+      "code": "PLA_HDPE",
+      "name": "HDPE",
+      "groupCode": "PLASTIC"
+    },
+    {
+      "code": "PLA_PVC",
+      "name": "PVC",
+      "groupCode": "PLASTIC"
+    },
+    {
+      "code": "PLA_LDPE",
+      "name": "LDPE",
+      "groupCode": "PLASTIC"
+    },
+    {
+      "code": "PLA_PP",
+      "name": "PP",
+      "groupCode": "PLASTIC"
+    },
+    {
+      "code": "PLA_PS",
+      "name": "PS",
+      "groupCode": "PLASTIC"
+    },
+    {
+      "code": "PLA_OTHER",
+      "name": "Other Plastic (O)",
+      "groupCode": "PLASTIC"
+    },
+    {
+      "code": "PLA_SUP",
+      "name": "Single Use Plastic",
+      "groupCode": "PLASTIC"
+    },
+    {
+      "code": "PLA_MLP",
+      "name": "Multi Layered Plastic",
+      "groupCode": "PLASTIC"
+    },
+    {
+      "code": "WET_FOOD",
+      "name": "Food Waste",
+      "groupCode": "WET"
+    },
+    {
+      "code": "WET_HORTICULTURE",
+      "name": "Horticulture Waste",
+      "groupCode": "WET"
+    },
+    {
+      "code": "WET_OTHER",
+      "name": "Other Wet Waste",
+      "groupCode": "WET"
+    },
+    {
+      "code": "SAN_SANITARY",
+      "name": "Sanitary Waste",
+      "groupCode": "SANITARY"
+    },
+    {
+      "code": "SAN_OTHER",
+      "name": "Other Sanitary Waste",
+      "groupCode": "SANITARY"
+    },
+    {
+      "code": "SPC_PAINT_DRUMS",
+      "name": "Discarded Paint Drums",
+      "groupCode": "SPECIAL_CARE"
+    },
+    {
+      "code": "SPC_CHEMICAL_CANS",
+      "name": "Pesticide / Chemical Cans",
+      "groupCode": "SPECIAL_CARE"
+    },
+    {
+      "code": "SPC_CFL",
+      "name": "CFL / Tube Lights",
+      "groupCode": "SPECIAL_CARE"
+    },
+    {
+      "code": "SPC_MEDICINES",
+      "name": "Expired Medicines",
+      "groupCode": "SPECIAL_CARE"
+    },
+    {
+      "code": "SPC_THERMOMETERS",
+      "name": "Broken Thermometers",
+      "groupCode": "SPECIAL_CARE"
+    },
+    {
+      "code": "SPC_BATTERIES",
+      "name": "Batteries (Non-IT)",
+      "groupCode": "SPECIAL_CARE"
+    },
+    {
+      "code": "SPC_SHARPS",
+      "name": "Used Needles / Sharps",
+      "groupCode": "SPECIAL_CARE"
+    },
+    {
+      "code": "SPC_OTHER",
+      "name": "Other Special Care Waste",
+      "groupCode": "SPECIAL_CARE"
+    }
+  ],
+  "classes": [
+    {
+      "sourceClassIndex": 0,
+      "sourceClass": "Aluminium_Can",
+      "adaniCategoryCode": "DRY_ALUMINIUM",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 1,
+      "sourceClass": "Aluminium_Foil",
+      "adaniCategoryCode": "DRY_ALUMINIUM",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 2,
+      "sourceClass": "Battery",
+      "adaniCategoryCode": "SPC_BATTERIES",
+      "mappingStatus": "PARTIAL",
+      "rule": "BATTERY_NON_IT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 3,
+      "sourceClass": "Brush",
+      "adaniCategoryCode": null,
+      "mappingStatus": "REJECTED",
+      "rule": "UNSUPPORTED_OBJECT",
+      "alternativeCodes": [],
+      "rejectionReason": "UNSUPPORTED_OBJECT_CLASS"
+    },
+    {
+      "sourceClassIndex": 4,
+      "sourceClass": "Bulb",
+      "adaniCategoryCode": "SPC_CFL",
+      "mappingStatus": "PARTIAL",
+      "rule": "CFL_VS_OTHER_LAMPS",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 5,
+      "sourceClass": "Fiber_Cardboard",
+      "adaniCategoryCode": "DRY_CARDBOARD",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 6,
+      "sourceClass": "Fiber_Cup-&-glass",
+      "adaniCategoryCode": "DRY_PAPER",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 7,
+      "sourceClass": "Fiber_Paper",
+      "adaniCategoryCode": "DRY_PAPER",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 8,
+      "sourceClass": "Footwear",
+      "adaniCategoryCode": null,
+      "mappingStatus": "REJECTED",
+      "rule": "UNSUPPORTED_OBJECT",
+      "alternativeCodes": [],
+      "rejectionReason": "UNSUPPORTED_OBJECT_CLASS"
+    },
+    {
+      "sourceClassIndex": 9,
+      "sourceClass": "Glass_Bottle",
+      "adaniCategoryCode": "DRY_GLASS",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 10,
+      "sourceClass": "Lighter",
+      "adaniCategoryCode": null,
+      "mappingStatus": "REJECTED",
+      "rule": "UNSUPPORTED_OBJECT",
+      "alternativeCodes": [],
+      "rejectionReason": "UNSUPPORTED_OBJECT_CLASS"
+    },
+    {
+      "sourceClassIndex": 11,
+      "sourceClass": "Metals",
+      "adaniCategoryCode": "DRY_METALS",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 12,
+      "sourceClass": "Metals_Bottle",
+      "adaniCategoryCode": "DRY_METALS",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 13,
+      "sourceClass": "Metals_Container",
+      "adaniCategoryCode": "DRY_METALS",
+      "mappingStatus": "PARTIAL",
+      "rule": "HAZARDOUS_CONTAINER",
+      "alternativeCodes": [
+        "SPC_PAINT_DRUMS",
+        "SPC_CHEMICAL_CANS"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 14,
+      "sourceClass": "Metals_Lid",
+      "adaniCategoryCode": "DRY_METALS",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 15,
+      "sourceClass": "Plastics-ABS_Electronics",
+      "adaniCategoryCode": "PLA_OTHER",
+      "mappingStatus": "PARTIAL",
+      "rule": "CASING_VS_EWASTE",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 16,
+      "sourceClass": "Plastics-HDPE_Bottle",
+      "adaniCategoryCode": "PLA_HDPE",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 17,
+      "sourceClass": "Plastics-HDPE_Container",
+      "adaniCategoryCode": "PLA_HDPE",
+      "mappingStatus": "PARTIAL",
+      "rule": "HAZARDOUS_CONTAINER",
+      "alternativeCodes": [
+        "SPC_CHEMICAL_CANS"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 18,
+      "sourceClass": "Plastics-HDPE_Lid",
+      "adaniCategoryCode": "PLA_HDPE",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 19,
+      "sourceClass": "Plastics-HDPE_Toys",
+      "adaniCategoryCode": "PLA_HDPE",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 20,
+      "sourceClass": "Plastics-HDPE_Tube",
+      "adaniCategoryCode": "PLA_HDPE",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 21,
+      "sourceClass": "Plastics-LDPE_Flexibles",
+      "adaniCategoryCode": "PLA_LDPE",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 22,
+      "sourceClass": "Plastics-MLP_Flexibles",
+      "adaniCategoryCode": "PLA_MLP",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 23,
+      "sourceClass": "Plastics-MLP_Tube",
+      "adaniCategoryCode": "PLA_MLP",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 24,
+      "sourceClass": "Plastics-PC_CD",
+      "adaniCategoryCode": "PLA_OTHER",
+      "mappingStatus": "FULL",
+      "rule": "OTHER_PLASTIC_RESIN",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 25,
+      "sourceClass": "Plastics-PC_Goggles",
+      "adaniCategoryCode": "PLA_OTHER",
+      "mappingStatus": "FULL",
+      "rule": "OTHER_PLASTIC_RESIN",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 26,
+      "sourceClass": "Plastics-PET_Blister-pack",
+      "adaniCategoryCode": "PLA_PET",
+      "mappingStatus": "PARTIAL",
+      "rule": "PET_VS_MLP_BLISTER",
+      "alternativeCodes": [
+        "PLA_MLP",
+        "SPC_MEDICINES"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 27,
+      "sourceClass": "Plastics-PET_Bottle",
+      "adaniCategoryCode": "PLA_PET",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 28,
+      "sourceClass": "Plastics-PET_Container",
+      "adaniCategoryCode": "PLA_PET",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 29,
+      "sourceClass": "Plastics-PET_Cup-&-glass",
+      "adaniCategoryCode": "PLA_PET",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [
+        "PLA_SUP"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 30,
+      "sourceClass": "Plastics-PP",
+      "adaniCategoryCode": "PLA_PP",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 31,
+      "sourceClass": "Plastics-PP_Comb",
+      "adaniCategoryCode": "PLA_PP",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 32,
+      "sourceClass": "Plastics-PP_Container",
+      "adaniCategoryCode": "PLA_PP",
+      "mappingStatus": "PARTIAL",
+      "rule": "PP_REUSABLE_VS_SINGLE_USE",
+      "alternativeCodes": [
+        "PLA_SUP"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 33,
+      "sourceClass": "Plastics-PP_Cup-&-glass",
+      "adaniCategoryCode": "PLA_SUP",
+      "mappingStatus": "PARTIAL",
+      "rule": "PP_REUSABLE_VS_SINGLE_USE",
+      "alternativeCodes": [
+        "PLA_PP"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 34,
+      "sourceClass": "Plastics-PP_Pen",
+      "adaniCategoryCode": "PLA_PP",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 35,
+      "sourceClass": "Plastics-PP_Spoon",
+      "adaniCategoryCode": "PLA_SUP",
+      "mappingStatus": "PARTIAL",
+      "rule": "PP_REUSABLE_VS_SINGLE_USE",
+      "alternativeCodes": [
+        "PLA_PP"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 36,
+      "sourceClass": "Plastics-PP_Straw",
+      "adaniCategoryCode": "PLA_SUP",
+      "mappingStatus": "FULL",
+      "rule": "PP_REUSABLE_VS_SINGLE_USE",
+      "alternativeCodes": [
+        "PLA_PP"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 37,
+      "sourceClass": "Plastics-PP_Tray",
+      "adaniCategoryCode": "PLA_SUP",
+      "mappingStatus": "PARTIAL",
+      "rule": "PP_REUSABLE_VS_SINGLE_USE",
+      "alternativeCodes": [
+        "PLA_PP"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 38,
+      "sourceClass": "Plastics-PS",
+      "adaniCategoryCode": "PLA_PS",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 39,
+      "sourceClass": "Plastics-PS_Container",
+      "adaniCategoryCode": "PLA_PS",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [
+        "PLA_SUP"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 40,
+      "sourceClass": "Plastics-PS_Cup-&-glass",
+      "adaniCategoryCode": "PLA_PS",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [
+        "PLA_SUP"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 41,
+      "sourceClass": "Plastics-PS_Flexibles",
+      "adaniCategoryCode": "PLA_PS",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 42,
+      "sourceClass": "Plastics-PS_Hangers",
+      "adaniCategoryCode": "PLA_PS",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 43,
+      "sourceClass": "Plastics-PVC_Flexibles",
+      "adaniCategoryCode": "PLA_PVC",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 44,
+      "sourceClass": "Plastics-PVC_Pipe",
+      "adaniCategoryCode": "PLA_PVC",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 45,
+      "sourceClass": "Plastics-Tetrapak_Carton",
+      "adaniCategoryCode": "PLA_MLP",
+      "mappingStatus": "PARTIAL",
+      "rule": "TETRAPAK_OSG_VS_ADANI",
+      "alternativeCodes": [
+        "DRY_CARDBOARD"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 46,
+      "sourceClass": "Textile_Clothes",
+      "adaniCategoryCode": "DRY_CLOTHING",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [
+        "DRY_RAGS"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 47,
+      "sourceClass": "Textile_Flexibles",
+      "adaniCategoryCode": "DRY_RAGS",
+      "mappingStatus": "PARTIAL",
+      "rule": "TEXTILE_VS_RAGS",
+      "alternativeCodes": [
+        "DRY_CLOTHING"
+      ],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 48,
+      "sourceClass": "Tire",
+      "adaniCategoryCode": "DRY_RUBBER",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    },
+    {
+      "sourceClassIndex": 49,
+      "sourceClass": "Wood",
+      "adaniCategoryCode": "DRY_WOOD",
+      "mappingStatus": "FULL",
+      "rule": "DIRECT",
+      "alternativeCodes": [],
+      "rejectionReason": null
+    }
+  ]
+}

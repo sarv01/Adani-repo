@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Outfit", sans-serif; color: #171717; }
+    .ln { position: absolute; left: 140px; top: 0; width: 760px; height: 1080px; display: flex; align-items: center; }
+    .t { font-size: 88px; font-weight: 600; line-height: 1.08; letter-spacing: -0.015em; }
+    .t span { display: inline-block; }
+    .red { color: #b91c1c; }
+  </style>
+  <div id="root" data-composition-id="copy" data-width="1920" data-height="1080">
+    <!-- local time = global - 4.23 -->
+    <div id="c1" class="ln clip" data-start="0.32" data-duration="1.4" data-track-index="0"><div class="t"><span class="a">Take</span> <span class="a">the</span> <span class="a">photo.</span></div></div>
+    <div id="c2" class="ln clip" data-start="1.77" data-duration="2.48" data-track-index="0"><div class="t" id="t2">The AI checks it in the background.</div></div>
+    <div id="c3" class="ln clip" data-start="4.73" data-duration="2.6" data-track-index="0"><div class="t"><span class="g">It</span> <span class="g">never</span> <span class="g">selects</span> <span class="g">anything</span> <span class="g">by</span> <span class="g">itself.</span></div></div>
+    <div id="c4" class="ln clip" data-start="8.52" data-duration="1.4" data-track-index="0"><div class="t" id="t4">You confirm.</div></div>
+    <div id="c5" class="ln clip" data-start="10.17" data-duration="3.5" data-track-index="0"><div class="t"><span class="n red">14</span> <span class="n">categories</span> <span class="n">it</span> <span class="n">won&rsquo;t</span> <span class="n">guess.</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const outT = (id, t) => tl.to(id, { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, t);
+    // 1: per word blur-in
+    tl.fromTo("#c1 .a", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power3.out", stagger: 0.08 }, 0.32);
+    outT("#c1", 1.5);
+    // 2: whole line blurs in
+    tl.fromTo("#t2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 1.77);
+    outT("#c2", 4.05);
+    // 3: per word, light grey to ink, no position change
+    tl.fromTo("#c3 .g", { color: "#d4d4d4" }, { color: "#171717", duration: 0.1, ease: "none", stagger: 0.09 }, 4.73);
+    outT("#c3", 7.12);
+    // 4: whole line
+    tl.fromTo("#t4", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 8.52);
+    outT("#c4", 9.72);
+    // 5: per word blur-in
+    tl.fromTo("#c5 .n", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power3.out", stagger: 0.07 }, 10.17);
+    outT("#c5", 13.45);
+    window.__timelines["copy"] = tl;
+  </script>
+</template>

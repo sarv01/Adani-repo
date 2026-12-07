@@ -1,0 +1,1 @@
+We built an AI that suggests one of 34 waste categories from a photo, then made sure it never picks one by itself. The operator confirms every entry, and for 14 categories the AI doesn't even guess.

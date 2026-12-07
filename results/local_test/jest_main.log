@@ -1,0 +1,14 @@
+PASS __tests__/localStack.live.test.tsx
+  local stack: app code -> backend -> model -> app UI -> sync
+    ✓ predicts a real photo through the Redux thunk, renders it, and syncs the accepted decision (366 ms)
+    ✓ an override is stored as OVERRODE_SUGGESTION with the operator category on the entry (289 ms)
+    ✓ an RDF/Rejected photo shows the rejected panel and the operator records it manually (303 ms)
+    ✓ an expired or wrong login gives an error result, never a crash, and the list stays usable (7 ms)
+  local stack with the model service DOWN
+    ○ skipped the app shows "unavailable" quickly and the entry is still recorded manually
+
+Test Suites: 1 passed, 1 total
+Tests:       1 skipped, 4 passed, 5 total
+Snapshots:   0 total
+Time:        1.44 s
+Ran all test suites matching /__tests__\/localStack.live.test.tsx/i.

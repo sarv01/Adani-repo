@@ -1,0 +1,28 @@
+{
+  "phase": "outage",
+  "ranAt": "2026-12-03T05:24:44.325487+00:00",
+  "passed": 4,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "classification -> 503 AI_UNAVAILABLE",
+      "ok": true,
+      "detail": "HTTP 503 in 7 ms"
+    },
+    {
+      "check": "fails fast (under 2 s)",
+      "ok": true,
+      "detail": "7 ms"
+    },
+    {
+      "check": "no service URL or key in the error",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "entry recorded without AI -> 207 CREATED",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
